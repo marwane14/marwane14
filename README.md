@@ -72,8 +72,3 @@
 
 ---
 
-## 🔭 Currently Learning & Building Next
-
-* Deploying a lightweight 3-node **K3s** cluster on Proxmox via **Terraform** &amp; **Ansible**
-* Expanding **PyTorch / NumPy** and local LLM / agent workflows (**Ollama**, **MCP**)
-* Building practical database projects with **Oracle SQL**
