@@ -5,7 +5,7 @@
 **Building hardened bare-metal cybersecurity infrastructure, local generative AI pipelines, and automated workflows.**
 
 <p>
-  <a href="https://www.linkedin.com/in/marwane-eljaafari">
+  <a href="https://www.linkedin.com/in/marwane-el-jaafari">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
