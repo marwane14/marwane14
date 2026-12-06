@@ -13,6 +13,18 @@
 </div>
 
 ---
+---
+
+## 🧰 Technical Stack
+
+| Domain | Tools &amp; Technologies |
+| :--- | :--- |
+| **Security &amp; Networking** | ![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white) ![Suricata](https://img.shields.io/badge/Suricata_IDS-E33B2B?style=flat-square) ![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-005571?style=flat-square) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-004043?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-1678F2?style=flat-square&logo=wireshark&logoColor=white) |
+| **Infrastructure &amp; Systems** | ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Local AI &amp; Automation** | ![ComfyUI](https://img.shields.io/badge/ComfyUI_(ROCm)-EE4C2C?style=flat-square) ![Open WebUI](https://img.shields.io/badge/Open_WebUI-111827?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white) |
+| **Languages &amp; Databases** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL_(coursework)-F80000?style=flat-square&logo=oracle&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) |
+
+---
 
 ## 🚀 Featured Projects
 
@@ -59,16 +71,5 @@
   </tr>
 </table>
 
----
 
-## 🧰 Technical Stack
-
-| Domain | Tools &amp; Technologies |
-| :--- | :--- |
-| **Security &amp; Networking** | ![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white) ![Suricata](https://img.shields.io/badge/Suricata_IDS-E33B2B?style=flat-square) ![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-005571?style=flat-square) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-004043?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-1678F2?style=flat-square&logo=wireshark&logoColor=white) |
-| **Infrastructure &amp; Systems** | ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| **Local AI &amp; Automation** | ![ComfyUI](https://img.shields.io/badge/ComfyUI_(ROCm)-EE4C2C?style=flat-square) ![Open WebUI](https://img.shields.io/badge/Open_WebUI-111827?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white) |
-| **Languages &amp; Databases** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL_(coursework)-F80000?style=flat-square&logo=oracle&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) |
-
----
 
