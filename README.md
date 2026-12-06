@@ -1,15 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:005571,100:d94f00&height=180&section=header&text=Marwane%20El%20Jaafari&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=DevSecOps%20%26%20Cybersecurity%20Engineering%20Student%20%40%20ESIEA&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:005571,100:d94f00&height=180&section=header&text=Marwane%20El%20Jaafari&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%E2%80%A2%20Systems%20Infrastructure%20%E2%80%A2%20Local%20AI%20Automation%20%40%20ESIEA&descAlignY=60&descSize=15" width="100%"/>
 
-**Building hardened bare-metal cybersecurity infrastructure, automated security pipelines, and distributed Python orchestration systems.**
+**Building hardened bare-metal cybersecurity infrastructure, local generative AI pipelines, and automated workflows.**
 
 <p>
-  <a href="https://www.linkedin.com/in/marwane-el-jaafari/">
+  <a href="https://www.linkedin.com/in/marwane-eljaafari">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/marwane14/Homelab-Experiments/actions/workflows/devsecops-security.yml">
-    <img src="https://github.com/marwane14/Homelab-Experiments/actions/workflows/devsecops-security.yml/badge.svg" alt="DevSecOps Security"/>
   </a>
 </p>
 
@@ -34,7 +31,7 @@
         <li><b>Perimeter &amp; Segmentation:</b> Protectli OPNsense, 802.1Q VLANs (<code>VLAN_SERVEURS</code> / <code>VLAN_PERSONNEL</code>), Default Deny policies.</li>
         <li><b>SIEM &amp; IDS:</b> Containerized <b>Wazuh v4.14.9</b> + OpenSearch ingesting OPNsense &amp; <b>Suricata</b> (<code>eve.json</code>, Syslog <code>UDP/514</code>).</li>
         <li><b>Zero-Trust Access &amp; PKI:</b> WireGuard Full-Tunnel + Wake-on-LAN, Tailscale Wayland RDP, automated Let's Encrypt DNS-01 TLS (Cloudflare).</li>
-        <li><b>Shift-Left CI/CD:</b> GitHub Actions running <b>Trivy</b> &amp; <b>Checkov</b> on every push.</li>
+        <li><b>IaC Exploration:</b> Proxmox VE 8.x provisioning workflows with Terraform.</li>
       </ul>
       <p align="center">
         <a href="https://github.com/marwane14/Homelab-Experiments/tree/main/writeups/Homelab-Experiments/01-OPNsense-VLAN-Segmentation-DHCP-Migration">Lab 01 VLANs</a> ·
@@ -53,9 +50,9 @@
         </a>
       </p>
       <ul>
-        <li><b>Distributed Orchestration:</b> Human-in-the-Loop pipeline automating 2D → 3D asset generation (<code>.glb</code>) and sandboxed Godot validation.</li>
-        <li><b>Backend &amp; Real-Time UI:</b> <b>Python 3.12</b>, <b>FastAPI</b>, WebSockets, and Mission Control dashboard for side-by-side 2D/3D review.</li>
-        <li><b>Automation &amp; Alerts:</b> <b>Docker Compose</b>, <b>MCP</b> (Model Context Protocol), <b>ComfyUI</b> (Hunyuan3D 2.1 ROCm), and <b>n8n</b> SMTP alerting.</li>
+        <li><b>Local 3D Generation:</b> <b>ComfyUI</b> (AMD ROCm) with <b>Hunyuan3D 2.1</b> &amp; <b>Tripo</b> to generate 3D meshes and PBR textures locally.</li>
+        <li><b>MCP Automation:</b> Interconnected <b>Blender</b> &amp; <b>Godot Engine</b> via Model Context Protocol (<b>MCP</b>) for automated asset import.</li>
+        <li><b>Orchestration &amp; Alerts:</b> <b>Docker Compose</b>, <b>n8n</b> SMTP alerts, and AI agent governance (<code>ROADMAP.md</code>, <code>STATE.md</code>, Git sprints).</li>
         <li><b>Guardrails:</b> Strict sandbox isolation (<code>res://sandbox/</code>, <code>res://addons/</code>) with automated headless checks.</li>
       </ul>
     </td>
@@ -68,14 +65,15 @@
 
 | Domain | Tools &amp; Technologies |
 | :--- | :--- |
-| **Security &amp; Networking** | ![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white) ![Suricata](https://img.shields.io/badge/Suricata_IDS-E33B2B?style=flat-square) ![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-005571?style=flat-square) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-004043?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-1678F2?style=flat-square&logo=wireshark&logoColor=white) |
-| **Infrastructure &amp; DevSecOps** | ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square) ![Checkov](https://img.shields.io/badge/Checkov-4A154B?style=flat-square) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) |
-| **Development &amp; Automation** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
+| **Security &amp; Networking** | ![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white) ![Suricata](https://img.shields.io/badge/Suricata_IDS-E33B2B?style=flat-square) ![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-005571?style=flat-square) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-004043?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-1678F2?style=flat-square&logo=wireshark&logoColor=white) |
+| **Infrastructure &amp; Systems** | ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform_(in_progress)-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Local AI &amp; Automation** | ![ComfyUI](https://img.shields.io/badge/ComfyUI_(ROCm)-EE4C2C?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![Open WebUI](https://img.shields.io/badge/Open_WebUI-111827?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white) |
+| **Languages &amp; Databases** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL_(coursework)-F80000?style=flat-square&logo=oracle&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) |
 
 ---
 
-## 🔭 Currently Building Next
+## 🔭 Currently Learning & Building Next
 
-* Provisioning a lightweight 3-node **K3s** cluster on Proxmox via **Terraform** (`bpg/proxmox`) &amp; **Ansible** hardening playbooks
-* Deploying **ArgoCD** GitOps with pod-level `NetworkPolicies` and TLS Ingress
-* Feeding Kubernetes telemetry into **Wazuh SIEM** + Python log anomaly detection
+* Deploying a lightweight 3-node **K3s** cluster on Proxmox via **Terraform** &amp; **Ansible**
+* Expanding **PyTorch / NumPy** and local LLM / agent workflows (**Ollama**, **MCP**)
+* Building practical database projects with **Oracle SQL**
